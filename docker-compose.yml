@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - '8000:8000'
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+  redis:
+    image: redis:7
+  worker:
+    build: .
+    command: celery -A project worker -l info
+    depends_on:
+      - redis
+    env_file:
+      - .env
