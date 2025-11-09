@@ -1,3 +1,4 @@
+
 # Saleor Subscription Extension — Advanced Edition
 
 This is an enhanced Django app that adds subscription/tier management plus:
@@ -21,3 +22,29 @@ This is an enhanced Django app that adds subscription/tier management plus:
 - Add real billing flows and invoices
 - Deploy to AWS/GCP with Docker and managed Redis
 
+
+
+
+
+
+
+
+
+Detailed Description - 
+
+Saleor Subscription Extension is an advanced Django-based SaaS subscription management system built to integrate with any modern web app or e-commerce backend.
+It provides APIs to handle user subscriptions, plan management, billing automation, and webhook handling for payment events.
+
+The system uses:
+
+Django + DRF for REST APIs
+
+GraphQL (Graphene) for flexible frontend queries
+
+Celery + Redis for asynchronous task handling (auto-renewals, cleanup jobs)
+
+Stripe (mocked) for payment integration and webhook event processing
+
+Docker & GitHub Actions CI for smooth deployment and automated testing
+
+This project demonstrates strong understanding of backend architecture, async task scheduling, API design, and DevOps integration — all skills that are highly valued in real-world software engineering roles.
